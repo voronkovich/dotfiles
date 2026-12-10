@@ -1,5 +1,6 @@
 [tools]
 node = "24"
+npm = "latest"
 uv = "latest"
 gh = "latest"
 
