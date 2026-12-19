@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 
 make --directory ~/.config/opencode opencode.json >/dev/null &&
-    exec npx -y -- @opencode/cli@"${OPENCODE_VERSION:-latest}" "$@"
+    exec npx -y --silent --allow-scripts=@opencode/cli -- @opencode/cli@"${OPENCODE_VERSION:-latest}" "$@"
